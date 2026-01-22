@@ -1,0 +1,6 @@
+age = int(input("Enter your age: "))
+
+if age >= 18:
+    print("The person is 18 years old or above.")
+else:
+    print("The person is below 18 years old.")
